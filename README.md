@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/assets/logistics-map-animated.svg" width="100%" alt="NeuroRoute Map Engine">
+  <img src="./docs/assets/logistics-map-animated.svg" width="100%" alt="NeuroRoute Map Engine">
 </div>
 
 <h1 align="center">🧠 NEUROROUTE AI</h1>
@@ -36,7 +36,7 @@ When disruptions (traffic, accidents, weather) occur, the backend feeds the live
 The application is built on a high-throughput, low-latency microservices architecture:
 
 <div align="center">
-  <img src="docs/assets/architecture-animated.svg" width="100%" alt="Architecture">
+  <img src="./docs/assets/architecture-animated.svg" width="100%" alt="Architecture">
 </div>
 
 ### Component Breakdown
