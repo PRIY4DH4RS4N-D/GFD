@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="./docs/assets/logistics-map-animated.svg" width="100%" alt="NeuroRoute Map Engine">
-</div>
-
 <h1 align="center">🧠 NEUROROUTE AI</h1>
 
 <p align="center"><strong>A real-time, AI-powered logistics control tower simulating intelligent multi-agent fleets with live Gemini 2.5 disruption resolution.</strong></p>
