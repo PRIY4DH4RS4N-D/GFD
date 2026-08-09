@@ -1,0 +1,32 @@
+# --- Node / Next.js (repo-wide) ---
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/coverage/
+**/.vercel/
+
+# --- Python ---
+**/__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- Virtual environments ---
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# --- Env / secrets ---
+.env
+.env.*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+
