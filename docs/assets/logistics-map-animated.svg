@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="100%">
   <defs>
     <style>
@@ -16,15 +17,15 @@
       /* Vehicles & Nodes */
       .node-hub { fill: #10B981; stroke: #047857; stroke-width: 3; }
       .node-dest { fill: #6366F1; stroke: #4338CA; stroke-width: 3; }
-      .vehicle { fill: #38BDF8; filter: drop-shadow(0 0 4px #38BDF8); }
+      .vehicle { fill: #38BDF8; }
       
       /* Disruption & AI Alerts */
       .alert-zone { fill: rgba(239, 68, 68, 0.1); stroke: #EF4444; stroke-width: 2; stroke-dasharray: 4 4; animation: alertPulse 2s infinite; }
       .disruption-icon { fill: #EF4444; }
       
       /* AI Copilot Panel */
-      .ai-panel { fill: rgba(15, 23, 42, 0.9); stroke: #312E81; stroke-width: 2; rx: 8; backdrop-filter: blur(4px); }
-      .ai-glow { fill: #8B5CF6; filter: blur(20px); opacity: 0.3; animation: aiPulse 3s infinite; }
+      .ai-panel { fill: rgba(15, 23, 42, 0.9); stroke: #312E81; stroke-width: 2; rx: 8; }
+      .ai-glow { fill: #8B5CF6; opacity: 0.3; animation: aiPulse 3s infinite; }
       
       @keyframes routeFlow {
         0% { stroke-dashoffset: 20; }
